@@ -7,7 +7,7 @@
 }:
 mkShell {
   name = "fooname-shell";
-  buildInputs = [
+  nativeBuildInputs = [
     go
     gopls
     golangci-lint
