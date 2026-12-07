@@ -3,6 +3,6 @@
 }:
 mkShell {
   name = "fooname-shell";
-  buildInputs = [
+  nativeBuildInputs = [
   ];
 }

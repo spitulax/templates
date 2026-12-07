@@ -7,7 +7,7 @@
 }:
 craneLib.devShell {
   name = "fooname-shell";
-  buildInputs = [
+  nativeBuildInputs = [
     (myLib.rustToolchain pkgs)
     rust-analyzer
     cargo-hakari

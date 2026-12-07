@@ -26,7 +26,7 @@ in
   stdenv = overrideCC clangStdenv clangFix;
 }) {
   name = "fooname-shell";
-  buildInputs = [
+  nativeBuildInputs = [
     lld
     xwin
     libllvm

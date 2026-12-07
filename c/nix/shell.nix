@@ -8,7 +8,7 @@
 }:
 mkShell {
   name = "fooname-shell";
-  buildInputs = [
+  nativeBuildInputs = [
     clang-tools
     meson
     ninja
